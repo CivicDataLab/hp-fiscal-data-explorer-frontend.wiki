@@ -9,3 +9,5 @@ But as of now, a short intro to some of the terminology that is being used in th
   * Receipts Details
   * Receipts Details : Districtwise
   * Schemes Details
+
+From here, you probably want to go check out [the page : dataflow overview](https://github.com/CivicDataLab/hp-fiscal-data-explorer-frontend/wiki/Data-Flow-Overview)
