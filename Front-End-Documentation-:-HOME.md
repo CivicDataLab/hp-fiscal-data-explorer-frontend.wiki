@@ -1,4 +1,4 @@
-## Welcome to the hp-fiscal-data-explorer-frontend documentation!
+**Welcome to the hp-fiscal-data-explorer-frontend documentation!**
 
 Okay so, this page provides a brief overview on what this website is about and how this documentation is structured. This page will be updated soon. 
 
