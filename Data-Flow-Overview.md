@@ -24,3 +24,5 @@ Broadly speaking, these are the main steps that are involved **for each of the d
 6. In the master component, if filter OR date range is changed, action is fired to 'get data' again, taking into account the applied filters & date range.
 7. In parallel, another action is fired to 'update filters data' ( because our filters are relational i.e. one afters the other.
 8. Once again, 'new data' and 'new filters data' is pushed into their corresponding reducers, which are made available to their corresponding 'master components' which in turn feed and update the data visualization components & the filter component.
+
+Now you probably want to go checkout [the page: actions & reducers](https://github.com/CivicDataLab/hp-fiscal-data-explorer-frontend/wiki/Actions-&-Reducers). It provides a detailed documentation of all that is written above, with specific focus on each of the data visualization verticals.
