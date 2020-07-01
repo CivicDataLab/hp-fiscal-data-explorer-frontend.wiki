@@ -1,1 +1,1 @@
-Scehemes Details
+Schemes Details
